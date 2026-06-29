@@ -1,0 +1,6 @@
+@Dome4_HostAddress = http://localhost:5002
+
+GET {{Dome4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
